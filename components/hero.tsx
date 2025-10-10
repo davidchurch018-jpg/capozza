@@ -240,7 +240,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             {/* 🔥 CTA Primaria - Liquid Glass Orange */}
             <Button
               size="lg"
-              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-bold uppercase tracking-wide border-2 border-white/40 isolate z-10 sm:shadow-[0_8px_24px_rgba(234,88,12,0.4)]"
+              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-bold uppercase tracking-wide border-2 border-white/40 isolate z-10 shadow-none sm:shadow-[0_8px_24px_rgba(234,88,12,0.4)]"
               style={{
                 background: 'linear-gradient(135deg, rgba(234, 88, 12, 0.95) 0%, rgba(194, 65, 12, 0.85) 100%)',
                 backdropFilter: 'blur(30px) saturate(180%)',
@@ -256,7 +256,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             {/* 💎 CTA Secondaria - Liquid Glass Blu */}
             <Button
               size="lg"
-              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-semibold border-2 isolate z-10 sm:shadow-[0_8px_24px_rgba(50,87,213,0.2)]"
+              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-semibold border-2 isolate z-10 shadow-none sm:shadow-[0_8px_24px_rgba(50,87,213,0.2)]"
               style={{
                 background: 'linear-gradient(135deg, rgba(50, 87, 213, 0.15) 0%, rgba(50, 87, 213, 0.08) 100%)',
                 backdropFilter: 'blur(40px) saturate(200%)',
