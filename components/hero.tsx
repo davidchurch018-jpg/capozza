@@ -240,12 +240,12 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             {/* 🔥 CTA Primaria - Liquid Glass Orange */}
             <Button
               size="lg"
-              className="group text-sm sm:text-base px-8 py-6 rounded-2xl shadow-2xl hover:shadow-[0_20px_60px_rgba(234,88,12,0.5)] transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-bold uppercase tracking-wide border-2 border-white/40"
+              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-bold uppercase tracking-wide border-2 border-white/40 isolate"
               style={{
                 background: 'linear-gradient(135deg, rgba(234, 88, 12, 0.95) 0%, rgba(194, 65, 12, 0.85) 100%)',
                 backdropFilter: 'blur(30px) saturate(180%)',
                 WebkitBackdropFilter: 'blur(30px) saturate(180%)',
-                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 12px 40px rgba(234, 88, 12, 0.6)',
+                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 8px 24px rgba(234, 88, 12, 0.4)',
                 color: 'white',
               }}
             >
@@ -256,7 +256,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             {/* 💎 CTA Secondaria - Liquid Glass Blu */}
             <Button
               size="lg"
-              className="group text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-semibold border-2"
+              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-semibold border-2 isolate"
               style={{
                 background: 'linear-gradient(135deg, rgba(50, 87, 213, 0.15) 0%, rgba(50, 87, 213, 0.08) 100%)',
                 backdropFilter: 'blur(40px) saturate(200%)',
