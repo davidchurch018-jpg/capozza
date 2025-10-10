@@ -45,8 +45,17 @@ export function Services({ lang, dict }: { lang: Locale; dict: Dictionary }) {
       <div className="container mx-auto px-6 lg:px-32 max-w-7xl">
         {/* 🎯 Section Header: 28-32pt secondo standard */}
         <div className="text-center max-w-2xl mx-auto mb-12 lg:mb-16">
-          <div className="inline-block px-4 py-2 bg-[#3257D5]/10 rounded-full mb-5">
-            <p className="text-sm font-semibold text-[#3257D5] tracking-wide uppercase">{dict.services.badge}</p>
+          <div 
+            className="inline-block px-4 lg:px-6 py-2 rounded-full mb-5 lg:mb-6 border-2"
+            style={{
+              background: 'linear-gradient(135deg, rgba(50, 87, 213, 0.25) 0%, rgba(50, 87, 213, 0.15) 100%)',
+              backdropFilter: 'blur(40px) saturate(200%) contrast(120%)',
+              WebkitBackdropFilter: 'blur(40px) saturate(200%) contrast(120%)',
+              borderColor: 'rgba(50, 87, 213, 0.3)',
+              boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.3), 0 8px 32px rgba(50, 87, 213, 0.25)'
+            }}
+          >
+            <p className="text-sm font-bold text-[#3257D5] tracking-wide uppercase">{dict.services.badge}</p>
           </div>
           <h2 
             className="font-serif font-light text-foreground mb-5 text-balance tracking-tight"
