@@ -233,19 +233,19 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           </div>
 
           <div
-            className={`flex flex-col sm:flex-row gap-3 sm:gap-4 md:gap-6 justify-center items-stretch sm:items-center pt-6 sm:pt-8 md:pt-12 px-4 transition-opacity duration-700 delay-300 ${
+            className={`flex flex-col sm:flex-row gap-4 sm:gap-4 md:gap-6 justify-center items-stretch sm:items-center pt-6 sm:pt-8 md:pt-12 px-4 transition-opacity duration-700 delay-300 ${
               isVisible ? "opacity-100" : "opacity-0"
             }`}
           >
             {/* 🔥 CTA Primaria - Liquid Glass Orange */}
             <Button
               size="lg"
-              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-bold uppercase tracking-wide border-2 border-white/40 isolate"
+              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-bold uppercase tracking-wide border-2 border-white/40 isolate z-10"
               style={{
                 background: 'linear-gradient(135deg, rgba(234, 88, 12, 0.95) 0%, rgba(194, 65, 12, 0.85) 100%)',
                 backdropFilter: 'blur(30px) saturate(180%)',
                 WebkitBackdropFilter: 'blur(30px) saturate(180%)',
-                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 8px 24px rgba(234, 88, 12, 0.4)',
+                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 6px 16px rgba(234, 88, 12, 0.3)',
                 color: 'white',
               }}
             >
@@ -256,13 +256,13 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             {/* 💎 CTA Secondaria - Liquid Glass Blu */}
             <Button
               size="lg"
-              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-semibold border-2 isolate"
+              className="group relative text-sm sm:text-base px-8 py-6 rounded-2xl transition-all duration-500 active:scale-95 touch-manipulation min-h-[56px] w-full sm:w-auto font-semibold border-2 isolate z-10"
               style={{
                 background: 'linear-gradient(135deg, rgba(50, 87, 213, 0.15) 0%, rgba(50, 87, 213, 0.08) 100%)',
                 backdropFilter: 'blur(40px) saturate(200%)',
                 WebkitBackdropFilter: 'blur(40px) saturate(200%)',
                 borderColor: 'rgba(50, 87, 213, 0.3)',
-                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.2), 0 8px 24px rgba(50, 87, 213, 0.2)',
+                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.2), 0 6px 16px rgba(50, 87, 213, 0.2)',
                 color: '#3257D5',
               }}
               onClick={() => {

@@ -71,7 +71,7 @@ export function MobileStickyButton({ lang, dict }: { lang: Locale; dict: Diction
               className="flex items-center justify-center gap-2 w-full py-3 bg-slate-100 text-slate-600 rounded-xl font-medium active:scale-95 transition-transform"
             >
               <X className="w-4 h-4" />
-              <span>Chiudi</span>
+              <span>{lang === 'it' ? 'Chiudi' : 'Close'}</span>
             </button>
           </div>
         )}
@@ -90,7 +90,7 @@ export function MobileStickyButton({ lang, dict }: { lang: Locale; dict: Diction
             className="flex items-center justify-center gap-3 w-full py-4 bg-white/10 hover:bg-white/20 text-white rounded-xl font-bold text-lg shadow-lg active:scale-95 transition-all backdrop-blur-sm border border-white/20"
           >
             <Calendar className="w-6 h-6" />
-            <span>PRENOTA VISITA</span>
+            <span>{dict.mobileStickyCta.bookVisit}</span>
           </button>
         </div>
 
