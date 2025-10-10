@@ -25,9 +25,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setIsVisible(true)
-          }
+          setIsVisible(entry.isIntersecting)
         })
       },
       { threshold: 0.1 },
@@ -309,14 +307,15 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
       </div>
     </section>
 
-    {/* 🎃 Halloween Easter Egg - Global FAB Button */}
+    {/* 🎃 Halloween Easter Egg - Global FAB Button - Visible only in Hero */}
     <button
       onClick={() => setShowMobileTeeth(!showMobileTeeth)}
       className="lg:hidden fixed bottom-8 left-4 z-[60] text-4xl transition-all duration-500 hover:scale-110 active:scale-95 bg-white/10 backdrop-blur-md rounded-full w-16 h-16 flex items-center justify-center border-2 border-white/20 shadow-2xl"
       style={{
         filter: showMobileTeeth ? 'grayscale(0) drop-shadow(0 0 12px rgba(255,165,0,0.6))' : 'grayscale(0.3)',
-        opacity: showMobileTeeth ? 1 : 0.5,
+        opacity: isVisible ? (showMobileTeeth ? 1 : 0.5) : 0,
         transform: showMobileTeeth ? 'rotate(360deg)' : 'rotate(0deg)',
+        pointerEvents: isVisible ? 'auto' : 'none',
       }}
       aria-label="Toggle teeth animation"
     >
