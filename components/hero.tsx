@@ -178,13 +178,14 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           </div>
         )}
         
-        {/* 🎃 Easter Egg Button - Solo Mobile */}
+        {/* 🎃 Easter Egg Button - Solo Mobile - FAB Style */}
         <button
           onClick={() => setShowMobileTeeth(!showMobileTeeth)}
-          className="lg:hidden fixed top-20 right-6 z-[60] text-3xl transition-all duration-300 hover:scale-110 active:scale-95 bg-white/10 backdrop-blur-md rounded-full w-12 h-12 flex items-center justify-center border border-white/20 shadow-lg"
+          className="lg:hidden fixed bottom-24 left-6 z-[60] text-4xl transition-all duration-500 hover:scale-110 active:scale-95 bg-white/10 backdrop-blur-md rounded-full w-16 h-16 flex items-center justify-center border-2 border-white/20 shadow-2xl"
           style={{
-            filter: showMobileTeeth ? 'grayscale(0)' : 'grayscale(0.3)',
-            opacity: showMobileTeeth ? 1 : 0.6,
+            filter: showMobileTeeth ? 'grayscale(0) drop-shadow(0 0 12px rgba(255,165,0,0.6))' : 'grayscale(0.3)',
+            opacity: showMobileTeeth ? 1 : 0.5,
+            transform: showMobileTeeth ? 'rotate(360deg)' : 'rotate(0deg)',
           }}
           aria-label="Toggle teeth animation"
         >
