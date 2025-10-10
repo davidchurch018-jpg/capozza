@@ -1,6 +1,6 @@
 "use client"
 
-import { Heart, Award, Users, Stethoscope } from "lucide-react"
+import { Award, Users } from "lucide-react"
 import type { Locale } from "@/i18n/config"
 import type { Dictionary } from "@/i18n/get-dictionary"
 
@@ -134,75 +134,6 @@ export function About({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           </div>
         </div>
 
-        {/* 3. FILOSOFIA E APPROCCIO - Compattata */}
-        <div className="mb-12 sm:mb-16 lg:mb-20">
-          <div className="text-center mb-8 lg:mb-12">
-            <h3 className="font-serif text-xl sm:text-2xl lg:text-3xl font-medium text-foreground mb-4 lg:mb-6">
-              {dict.about.philosophyTitle}
-            </h3>
-            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-              {dict.about.philosophyDesc}
-            </p>
-          </div>
-          
-                    {/* 💎 Philosophy Cards con Liquid Glass */}
-          <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
-            <div 
-              className="group rounded-3xl p-6 lg:p-8 border-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
-              style={{
-                background: 'linear-gradient(135deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0.12) 100%)',
-                backdropFilter: 'blur(40px) saturate(200%) contrast(115%)',
-                WebkitBackdropFilter: 'blur(40px) saturate(200%) contrast(115%)',
-                borderColor: 'rgba(50, 87, 213, 0.2)',
-                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 4px 20px rgba(50, 87, 213, 0.1)'
-              }}
-            >
-              <div className="flex items-start gap-4 mb-4 lg:mb-6">
-                <div 
-                  className="w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0 transition-all duration-500 group-hover:scale-110 group-hover:rotate-6"
-                  style={{
-                    background: 'linear-gradient(135deg, rgba(50, 87, 213, 0.95) 0%, rgba(40, 70, 180, 0.85) 100%)',
-                    boxShadow: '0 6px 20px rgba(50, 87, 213, 0.4)'
-                  }}
-                >
-                  <Stethoscope className="w-7 h-7 text-white" />
-                </div>
-                <h4 className="font-serif text-xl lg:text-2xl font-semibold text-foreground">{dict.about.approachTitle}</h4>
-              </div>
-              <p className="text-base lg:text-lg text-muted-foreground leading-relaxed">
-                {dict.about.approachDesc}
-              </p>
-            </div>
-
-            <div 
-              className="group rounded-3xl p-6 lg:p-8 border-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
-              style={{
-                background: 'linear-gradient(135deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0.12) 100%)',
-                backdropFilter: 'blur(40px) saturate(200%) contrast(115%)',
-                WebkitBackdropFilter: 'blur(40px) saturate(200%) contrast(115%)',
-                borderColor: 'rgba(50, 87, 213, 0.2)',
-                boxShadow: 'inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 4px 20px rgba(50, 87, 213, 0.1)'
-              }}
-            >
-              <div className="flex items-start gap-4 mb-4 lg:mb-6">
-                <div 
-                  className="w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0 transition-all duration-500 group-hover:scale-110 group-hover:rotate-6"
-                  style={{
-                    background: 'linear-gradient(135deg, rgba(50, 87, 213, 0.95) 0%, rgba(40, 70, 180, 0.85) 100%)',
-                    boxShadow: '0 6px 20px rgba(50, 87, 213, 0.4)'
-                  }}
-                >
-                  <Heart className="w-7 h-7 text-white" />
-                </div>
-                <h4 className="font-serif text-xl lg:text-2xl font-semibold text-foreground">{dict.about.familyApproach}</h4>
-              </div>
-              <p className="text-base lg:text-lg text-muted-foreground leading-relaxed">
-                {dict.about.familyApproachDesc}
-              </p>
-            </div>
-          </div>
-        </div>
-        
       </div>
     </section>
   )
