@@ -25,10 +25,11 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          setIsVisible(entry.isIntersecting)
+          // Scompare non appena inizi a scrollare via dalla hero (threshold più alto)
+          setIsVisible(entry.isIntersecting && entry.intersectionRatio > 0.7)
         })
       },
-      { threshold: 0.1 },
+      { threshold: [0, 0.1, 0.3, 0.5, 0.7, 0.9, 1] },
     )
 
     if (sectionRef.current) {
