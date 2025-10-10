@@ -30,6 +30,18 @@
   --chart-4: oklch(0.6 0.18 264);
   --chart-5: oklch(0.92 0.03 80);
   --radius: 1.5rem; /* Larger, more modern radius */
+  
+  /* 🎨 BRAND COLORS - Cambia questi per modificare l'intera palette */
+  --brand-primary: #3257D5; /* Blu Principale - Badge, testi, icone */
+  --brand-primary-dark: #2845B4; /* Blu Scuro - Hover, stati attivi */
+  --brand-primary-rgb: 50, 87, 213; /* RGB per rgba() */
+  --brand-primary-dark-rgb: 40, 70, 180; /* RGB scuro per rgba() */
+  --brand-accent: #EA580C; /* Arancione CTA - Pulsanti principali */
+  --brand-accent-dark: #C2410C; /* Arancione scuro - Hover CTA */
+  --brand-accent-rgb: 234, 88, 12; /* RGB per rgba() */
+  --brand-accent-dark-rgb: 194, 65, 12; /* RGB scuro per rgba() */
+  --brand-success: #059669; /* Verde - Successo, conferme */
+  --brand-success-rgb: 5, 150, 105; /* RGB verde */
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.55 0.15 264);
