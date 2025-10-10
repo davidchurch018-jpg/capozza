@@ -11,6 +11,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   const [isVisible, setIsVisible] = useState(false)
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 })
   const [isMobile, setIsMobile] = useState(false)
+  const [showMobileTeeth, setShowMobileTeeth] = useState(false)
 
   useEffect(() => {
     // Detect if it's a touch device
@@ -144,36 +145,51 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           </div>
         </div>
         
-        {/* Mobile: Dentini statici animati con float - SOLO MOBILE */}
-        <div className="block lg:hidden">
-          {/* LATO SINISTRO - Mobile static */}
-          <div className="absolute left-[8%] top-[15%] text-xl opacity-35 animate-[float_6s_ease-in-out_infinite]">
-            🦷
+        {/* Mobile: Dentini statici animati con float - SOLO MOBILE - Easter Egg */}
+        {showMobileTeeth && (
+          <div className="block lg:hidden">
+            {/* LATO SINISTRO - Mobile static */}
+            <div className="absolute left-[8%] top-[15%] text-xl opacity-35 animate-[float_6s_ease-in-out_infinite]">
+              🦷
+            </div>
+            <div className="absolute left-[5%] top-[35%] text-lg opacity-30 animate-[float_8s_ease-in-out_infinite_1s]">
+              🦷
+            </div>
+            <div className="absolute left-[10%] top-[55%] text-2xl opacity-25 animate-[float_7s_ease-in-out_infinite_2s]">
+              🦷
+            </div>
+            <div className="absolute left-[6%] top-[75%] text-base opacity-35 animate-[float_9s_ease-in-out_infinite_3s]">
+              🦷
+            </div>
+            
+            {/* LATO DESTRO - Mobile static specchiati */}
+            <div className="absolute right-[8%] top-[20%] text-xl opacity-35 animate-[float_6.5s_ease-in-out_infinite_0.5s]">
+              🦷
+            </div>
+            <div className="absolute right-[5%] top-[40%] text-lg opacity-30 animate-[float_8.5s_ease-in-out_infinite_1.5s]">
+              🦷
+            </div>
+            <div className="absolute right-[10%] top-[60%] text-2xl opacity-25 animate-[float_7.5s_ease-in-out_infinite_2.5s]">
+              🦷
+            </div>
+            <div className="absolute right-[6%] top-[80%] text-base opacity-35 animate-[float_9.5s_ease-in-out_infinite_3.5s]">
+              🦷
+            </div>
           </div>
-          <div className="absolute left-[5%] top-[35%] text-lg opacity-30 animate-[float_8s_ease-in-out_infinite_1s]">
-            🦷
-          </div>
-          <div className="absolute left-[10%] top-[55%] text-2xl opacity-25 animate-[float_7s_ease-in-out_infinite_2s]">
-            🦷
-          </div>
-          <div className="absolute left-[6%] top-[75%] text-base opacity-35 animate-[float_9s_ease-in-out_infinite_3s]">
-            🦷
-          </div>
-          
-          {/* LATO DESTRO - Mobile static specchiati */}
-          <div className="absolute right-[8%] top-[20%] text-xl opacity-35 animate-[float_6.5s_ease-in-out_infinite_0.5s]">
-            🦷
-          </div>
-          <div className="absolute right-[5%] top-[40%] text-lg opacity-30 animate-[float_8.5s_ease-in-out_infinite_1.5s]">
-            🦷
-          </div>
-          <div className="absolute right-[10%] top-[60%] text-2xl opacity-25 animate-[float_7.5s_ease-in-out_infinite_2.5s]">
-            🦷
-          </div>
-          <div className="absolute right-[6%] top-[80%] text-base opacity-35 animate-[float_9.5s_ease-in-out_infinite_3.5s]">
-            🦷
-          </div>
-        </div>
+        )}
+        
+        {/* 🎃 Easter Egg Button - Solo Mobile */}
+        <button
+          onClick={() => setShowMobileTeeth(!showMobileTeeth)}
+          className="lg:hidden absolute top-6 right-6 z-20 text-3xl transition-all duration-300 hover:scale-110 active:scale-95"
+          style={{
+            filter: showMobileTeeth ? 'grayscale(0)' : 'grayscale(0.3)',
+            opacity: showMobileTeeth ? 1 : 0.6,
+          }}
+          aria-label="Toggle teeth animation"
+        >
+          🎃
+        </button>
         
         {/* Sottile glow che segue il cursore */}
         <div
