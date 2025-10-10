@@ -85,7 +85,7 @@ export function About({ lang, dict }: { lang: Locale; dict: Dictionary }) {
                   Dr. Luciano Capozza
                 </h3>
                 {/* 💎 Specializzazione */}
-                <p className="text-[#3257D5] font-bold text-base lg:text-lg tracking-wide mb-4 lg:mb-6">
+                <p className="text-[#3257D5] font-bold text-base lg:text-lg tracking-wide mb-4 lg:mb-6 text-balance">
                   {dict.about.subtitle}
                 </p>
                 
