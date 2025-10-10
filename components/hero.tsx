@@ -181,7 +181,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         {/* 🎃 Easter Egg Button - Solo Mobile */}
         <button
           onClick={() => setShowMobileTeeth(!showMobileTeeth)}
-          className="lg:hidden absolute top-6 right-6 z-20 text-3xl transition-all duration-300 hover:scale-110 active:scale-95"
+          className="lg:hidden fixed top-20 right-6 z-[60] text-3xl transition-all duration-300 hover:scale-110 active:scale-95 bg-white/10 backdrop-blur-md rounded-full w-12 h-12 flex items-center justify-center border border-white/20 shadow-lg"
           style={{
             filter: showMobileTeeth ? 'grayscale(0)' : 'grayscale(0.3)',
             opacity: showMobileTeeth ? 1 : 0.6,
